@@ -110,6 +110,9 @@ const MoreServicesSection: React.FC = () => {
           <a href="/web-negocios-toledo" className="text-primary hover:underline mx-2">
             {es ? 'Web para negocios en Toledo' : 'Websites for businesses in Toledo'}
           </a>
+          <a href="/despachos/" className="text-primary hover:underline mx-2">
+            {es ? 'Demo gratuita de IA para despachos' : 'Free AI demo for law firms'}
+          </a>
           <a href="/metodologia" className="text-primary hover:underline mx-2">
             {es ? 'Cómo trabajamos' : 'How we work'}
           </a>
